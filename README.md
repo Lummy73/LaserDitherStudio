@@ -138,4 +138,4 @@ chmod +x install_linux.sh run_linux.sh
 
 ## Лицензия
 
-Проект передан в общественное достояние под лицензией [The Unlicense](LICENSE).
+GNU General Public License v3.0 (GPLv3)
